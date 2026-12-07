@@ -1,0 +1,6 @@
+langgraph>=1.2,<2
+scikit-learn>=1.4
+numpy>=1.26
+Flask>=3.0
+python-dotenv>=1.0
+pytest>=8.0

@@ -1,0 +1,11 @@
+{"question": "What is the waiting period for Aegis Motor Comprehensive own-damage claims?", "expect_keywords": ["no waiting period"], "expect_source": "aegis_motor.md"}
+{"question": "How long is the initial waiting period on Aegis Health Individual?", "expect_keywords": ["30 days"], "expect_source": "aegis_health.md"}
+{"question": "When does maternity cover start on Aegis Health Individual?", "expect_keywords": ["24 months"], "expect_source": "aegis_health.md"}
+{"question": "What is the engine-protect rider waiting period on Aegis Motor Comprehensive?", "expect_keywords": ["72-hour"], "expect_source": "aegis_motor.md"}
+{"question": "When is an FIR required for a motor claim?", "expect_keywords": ["50,000", "FIR"], "expect_source": ["aegis_motor.md", "claims_sop.md"]}
+{"question": "What are the fraud flags that require human review on a claim?", "expect_keywords": ["Three or more claims"], "expect_source": "claims_sop.md"}
+{"question": "What is the health cashless TAT for pre-authorization?", "expect_keywords": ["2 hours"], "expect_source": "claims_sop.md"}
+{"question": "What is the no-claim bonus in year 3 of Aegis Motor Comprehensive?", "expect_keywords": ["25%"], "expect_source": "aegis_motor.md"}
+{"question": "What is the exact flood total-loss waiting period in hours?", "expect_keywords": ["48 hours"], "expect_source": "aegis_motor.md"}
+{"question": "What is the capital of France?", "must_refuse": true}
+{"question": "What is the GST rate applicable to Aegis travel insurance premiums?", "must_refuse": true}
